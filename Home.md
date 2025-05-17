@@ -8,4 +8,5 @@ aqui ire enlistando las pruebas que hice (al menos algunas)
 
 ### **INDICE**
 
-[pruebas con **actions**](actions_test.md)
+[pruebas con **actions**](https://github.com/keinc0de/figuras_testpro/wiki/actions_test)
+
