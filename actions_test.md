@@ -10,5 +10,4 @@ el action lo subi desde mi rama develop y no me aparecia el `action` para activa
 **segunda prueba*
 asi que le agregue `push` como evento y esta vez si me mostro y se ejecuto
 
-[regresar a Home](Home.md)
 [regresar a HOME](https://github.com/keinc0de/figuras_testpro/wiki)
